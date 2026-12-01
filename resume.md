@@ -26,7 +26,7 @@ A 16-year-old full-stack software engineer and interaction designer with an arde
 - Skilled at rapidly translating cross-disciplinary concepts into production-ready software.
 - High-efficiency balance between high school academics and intensive open-source / hackathon engineering.
 - Independent creator with a single Bilibili video achieving over **206,000 views**.
-- Long-term aspiration: Advancing into **AI + BCI (Brain–Computer Interfaces / AI Life Sciences)**.
+- Long-term aspiration: Advancing into **AI research** and **AI + BCI (Brain–Computer Interfaces / AI Life Sciences)**.
 
 ---
 
