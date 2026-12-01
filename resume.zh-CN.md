@@ -8,6 +8,7 @@
 - **所在地**：中国杭州
 - **邮箱**：[ariakage@outlook.com](mailto:ariakage@outlook.com) · [ariakage233@gmail.com](mailto:ariakage233@gmail.com)
 - **MBTI**：INFP-T
+- **代词**：她（想叫什么都可以）
 - **社交与媒体**：
   - **哔哩哔哩**：[space.bilibili.com/397468524](https://space.bilibili.com/397468524)
   - **GitHub**：[github.com/Ariakage](https://github.com/Ariakage)
@@ -18,6 +19,7 @@
   - **小红书**：[咏影 Ariakage](https://xhslink.com/m/8b6zlBXYK84)
   - **抖音**：[咏影 Ariakage](https://www.douyin.com/user/MS4wLjABAAAALxZw1hKIPW7_o4HuzBvtc5vkJfpABLlncQW7Ms1g39fXBT_eXXGRj-txaPMl4G6M)
   - **微信公众号**：咏影冥界
+  - **Bonjour!**：[bonjour.bio/ariakage](https://bonjour.bio/ariakage)
 
 ---
 
@@ -85,17 +87,28 @@
 
 ### **核心及进行中的项目**
 
-**鞘（Saya Harness）**（2026 年 11 月至今）
-使用 Rust 构建的模块化、事件驱动 AI Agent Harness。
+**aminfer**（2026 年 11 月至今）
+面向 Apple Silicon 的本地推理引擎。相较于 llama.cpp 只使用 GPU 与 Metal，本项目还支持**协同调度 CPU P/E 核、SME2、ANE、NAX TensorOps、统一内存与 NVMe**，采用**零拷贝内存、冷专家异步加载、多层投机解码与混合量化**。
+- 引擎核心使用 Zig 与 ARMv9.2 SME2 汇编微内核，GPU 内核使用 Metal Shading Language，经 Objective-C 桥接调用 Metal、CoreML 等系统框架，运行时不依赖 Python / PyTorch。
+- 提供 CLI、兼容 OpenAI / Anthropic 接口的 HTTP/SSE 服务与 C / Python SDK，支持多 LoRA / DoRA 热加载和可选的 LoopCD 对比解码。
+- 完成一轮深度代码审查与修复，为 HTTP 请求、模型文件和 tokenizer 等不可信输入的解析器加入 fuzz 回归测试。
+- [GitHub：Ariakage/aminfer](https://github.com/Ariakage/aminfer)
+
+**Soyo Harness（原名 鞘 / Saya Harness）**（2026 年 11 月至今）
+使用 Rust 构建的模块化、事件驱动 AI Agent Harness，同时支持编程任务与通用任务，提供 CLI、默认 TUI 和桌面端（Tauri + React，开发中）。
 - 为 LLM Agent 提供高性能执行运行时和沙箱环境，用于调用外部工具并编排复杂任务。
 - 采用模块化插件架构，支持结构化事件流和状态管理。
 - 面向确定性的 Agent 评测与可复现的基准测试框架设计。
-- [GitHub：Ariakage/saya-harness](https://github.com/Ariakage/saya-harness)
+- 原生执行默认启用 macOS Seatbelt / Linux Bubblewrap + Seccomp 隔离，网络默认拒绝、经域名白名单代理放行，提供 auto / bypass / manual 三种权限模式。
+- 接入 stdio / Streamable HTTP MCP，凭据经授权规则检查后才注入，MCP 任务响应按未完成的任务键校验。
+- Goal 与子 Agent 编排：计划持久化、预算实时核算，Goal 租约以接管代次隔离，远程 worker 校验协议头与任务身份，相关运行写入持久事件日志。
+- [GitHub：Ariakage/soyo-harness](https://github.com/Ariakage/soyo-harness)
 
 **live2d-agent-kit**（2026 年）
 面向 Codex 和 AI Agent 的 Live2D 自动化创作工作流。
 - 自动完成从 PSD / PNG 图层拆分，到 Live2D 绑定、网格变形和参数绑定的整条流程。
 - 引入实时 WebGL 渲染校验，服务于 Agent 自主交互流程。
+- GitHub 获得 64 个 Star（截至 2026 年 12 月）。
 - [GitHub：Ariakage/live2d-agent-kit](https://github.com/Ariakage/live2d-agent-kit)
 
 **简儿 Pro（JianerPro）**（2026 年 2 月 – 2026 年 8 月，担任核心负责人）
@@ -116,6 +129,7 @@
 
 **升变（InspireFlow）**（AdventureX 2026 黑客松）
 面向创作者的 AI 全生命周期创意协作平台。
+*成绩*：AdventureX 2026 作品展示（Gallery）人气 Top 1。
 - 队伍：AdvxPlora2026。
 - 连接创作者与品牌客户，通过 PAWN AI 将灵感转化为可交付的创意项目。
 - 核心模式：可穿戴智能戒指 + 本地隐私 AI + 公开社区共创（Build in Public）。
@@ -148,6 +162,14 @@
 - 跨境美食旅行伴侣 Web 应用，通过扫描二维码翻译点餐内容。
 - [GitHub：Ariakage/taberu-mate](https://github.com/Ariakage/taberu-mate)
 
+**ikat-skill**（2026 年 11 月）
+- 低 Token 消耗的代码库表征 Skill，为编程 Agent 生成确定性的本地索引、长度受限的摘要和有证据支撑的 Mermaid 图。
+- [GitHub：Ariakage/ikat-skill](https://github.com/Ariakage/ikat-skill)
+
+**KiguFit**（2026 年 9 月）
+- 使用 Swift 开发的 iOS 应用，利用 iPhone 的面容组件帮助用户确认头壳尺寸，以及头壳 OBJ 模型是否合适。
+- [GitHub：Ariakage/kigufit-ios](https://github.com/Ariakage/kigufit-ios)
+
 **月读虚拟 AI 主播（Yuedu Virtual AI VTuber）**（2026 年 2 月至今）
 - 以《超时空辉耀姬！》中的“月读”概念为原型的实时互动 Live2D AI 虚拟主播。
 - 实现自主对话、Live2D 动作合成，以及 VRChat 集成架构。
@@ -172,6 +194,7 @@
 ### **计算机科学与技术**
 - **2026 年**：LEV0 Minicamp 长沙 2026 黑客松 **AI + 生命科学赛道冠军**（*ProteinSplitAudit*）
 - **2026 年**：智极松 2026（AI Skillathon 2026）**晋级半决赛**（后期主动放弃）
+- **2026 年**：AdventureX 2026 作品展示（Gallery）人气 Top 1（*InspireFlow*）
 - **2026 年**：BuilderUP 杭州站 2606（*获得 4 支队伍支持*）
 - **2026 年**：全国计算机等级考试（NCRE）二级
 - **2025 年**：杭州市中小学生科技节编程挑战赛 **三等奖**
@@ -199,9 +222,9 @@
 
 ## 技术技能
 
-- **核心语言**：Python、Rust、Go、C++、C#、Java、PHP、JavaScript、TypeScript、SQL、Bash
+- **核心语言**：Python、Rust、Zig、Go、C++、C#、Java、PHP、JavaScript、TypeScript、SQL、Bash
 - **前端与 UI/UX**：Next.js、React、Vue.js、HTML5、CSS3、Tailwind CSS、Soft UI、Figma、Pixso、即时设计（js.design）
-- **AI 与系统**：AI Agent Harness（鞘 Saya）、LLM 集成、计算机视觉（CV）、PyTorch、数据泄漏审计、Live2D 绑定 / WebGL
+- **AI 与系统**：AI Agent Harness（Soyo Harness，原名鞘 Saya）、Apple Silicon 本地推理（Metal / SME2 / CoreML）、LLM 集成、计算机视觉（CV）、PyTorch、数据泄漏审计、Live2D 绑定 / WebGL
 - **后端与云**：Flask、Django、Go-Iris、Linux、Docker、宝塔面板、Cloudflare CDN、GitHub Actions / CI/CD 工作流
 - **跨平台与游戏开发**：Flutter、uni-app、Unity 2D、Phaser.js
 - **硬件与物联网**：PCB 布局、电路设计、原理图绘制与焊接、PlatformIO

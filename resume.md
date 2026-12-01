@@ -8,11 +8,13 @@
 - **Location**: Hangzhou, China (杭州)
 - **Emails**: [ariakage@outlook.com](mailto:ariakage@outlook.com) · [ariakage233@gmail.com](mailto:ariakage233@gmail.com)
 - **MBTI**: INFP-T
+- **Pronouns**: she/her (call me whatever you like)
 - **Social & Media**:
   - **Bilibili**: [space.bilibili.com/397468524](https://space.bilibili.com/397468524)
   - **GitHub**: [github.com/Ariakage](https://github.com/Ariakage)
   - **𝕏 (Twitter)**: [x.com/Ariakage_](https://x.com/Ariakage_)
   - **Website**: [ariakage.com](https://ariakage.com)
+  - **Bonjour!**: [bonjour.bio/ariakage](https://bonjour.bio/ariakage)
 
 ---
 
@@ -76,17 +78,28 @@ A 16-year-old full-stack software engineer and interaction designer with an arde
 
 ### **Core & Ongoing Projects**
 
-**Saya Harness (鞘)** *(Nov 2026 – Present)*  
-A modular, event-driven AI Agent harness built in Rust.  
+**aminfer** *(Nov 2026 – Present)*  
+A local inference engine for Apple Silicon. Where llama.cpp uses only the GPU and Metal, aminfer also **co-schedules CPU P/E cores, SME2, the ANE, NAX TensorOps, unified memory, and NVMe**, and uses **zero-copy memory, asynchronous cold-expert loading, multi-level speculative decoding, and mixed quantization**.  
+- Engine core written in Zig with ARMv9.2 SME2 assembly microkernels; GPU kernels in Metal Shading Language; Metal, CoreML, and other system frameworks reached through an Objective-C bridge. No Python or PyTorch at runtime.  
+- Ships a CLI, an OpenAI/Anthropic-compatible HTTP/SSE server, and C/Python SDKs, with multi-LoRA/DoRA hot-loading and optional LoopCD contrastive decoding.  
+- Went through a deep code review with fixes, and added fuzz regression tests for parsers that handle untrusted input (HTTP requests, model files, tokenizers).  
+- [GitHub: Ariakage/aminfer](https://github.com/Ariakage/aminfer)
+
+**Soyo Harness (formerly Saya Harness / 鞘)** *(Nov 2026 – Present)*  
+A modular, event-driven AI Agent harness built in Rust for both coding and general tasks, with a CLI, a default TUI, and a desktop app (Tauri + React, in progress).  
 - High-performance execution runtime and sandboxed environment for LLM agents to interact with external tools and orchestrate complex tasks.  
 - Modular plugin architecture with structured event streaming and state management.  
 - Designed for deterministic agent evaluation and reproducible benchmark harnesses.  
-- [GitHub: Ariakage/saya-harness](https://github.com/Ariakage/saya-harness)
+- Native execution is sandboxed by default with macOS Seatbelt / Linux Bubblewrap + Seccomp; network access is denied by default and allowed through a domain-allowlist proxy. Offers auto / bypass / manual permission modes.  
+- Supports stdio / Streamable HTTP MCP; credentials are injected only after passing grant checks, and MCP task responses are validated against outstanding task keys.  
+- Goal and sub-agent orchestration: persisted plans, real-time budget accounting, Goal leases fenced by a takeover generation, remote workers that verify the protocol header and task identity, and durable event journals for these runs.  
+- [GitHub: Ariakage/soyo-harness](https://github.com/Ariakage/soyo-harness)
 
 **live2d-agent-kit** *(2026)*  
 An automated Live2D creation workflow tailored for Codex and AI agents.  
 - Automates the pipeline from PSD/PNG layer decomposition to Live2D rigging, mesh deformation, and parameter binding.  
 - Incorporates real-time WebGL rendering validation for autonomous agent interaction pipelines.  
+- 64 stars on GitHub (as of Dec 2026).  
 - [GitHub: Ariakage/live2d-agent-kit](https://github.com/Ariakage/live2d-agent-kit)
 
 **JianerPro** *(Feb 2026 – Aug 2026 as Core Lead)*  
@@ -105,6 +118,7 @@ An AI companion application combining Galgame-style nurturing mechanics with emo
 
 **InspireFlow (升变)** *(AdventureX 2026 Hackathon)*  
 An AI-powered full-lifecycle creative collaboration platform for creators.  
+*Award*: Gallery Popularity Top 1 at AdventureX 2026.  
 - Core model: Wearable smart ring + local privacy AI + public community co-creation (Build in Public).  
 - Covers the complete workflow: topic capture, copywriting, video scripting, and commercial fulfillment.  
 - Official Site: [advx.uk](https://advx.uk) · [GitHub: AdvxPlora2026/inspire-flow](https://github.com/AdvxPlora2026/inspire-flow) · [Showcase on AdventureX Gallery](https://gallery.adventure-x.org/projects/cmrypyu5e000002i9ojv43inb)  
@@ -134,6 +148,14 @@ A lightweight, gesture-driven learning platform with a "Magnetic" UI concept.
 - Cross-border culinary travel companion web app using QR-code order translations.  
 - [GitHub: Ariakage/taberu-mate](https://github.com/Ariakage/taberu-mate)
 
+**ikat-skill** *(Nov 2026)*  
+- A low-token codebase representation Skill that gives coding agents a deterministic local index, a length-bounded digest, and evidence-grounded Mermaid diagrams.  
+- [GitHub: Ariakage/ikat-skill](https://github.com/Ariakage/ikat-skill)
+
+**KiguFit** *(Sep 2026)*  
+- An iOS app in Swift that uses the iPhone's face-scanning hardware to help users check head-shell size and whether a head-shell OBJ model fits them.  
+- [GitHub: Ariakage/kigufit-ios](https://github.com/Ariakage/kigufit-ios)
+
 **Yuedu Virtual AI VTuber** *(Feb 2026 – Present)*  
 - Real-time interactive Live2D AI VTuber based on the "Yuedu" concept from *Choukouki Kaguya-hime*.  
 - Autonomous dialogue, Live2D motion synthesis, and VRChat integration architecture.
@@ -157,6 +179,7 @@ A lightweight, gesture-driven learning platform with a "Magnetic" UI concept.
 ### **Computer Science & Technology**
 - **2026** — **Champion (AI + Life Sciences Track)**, LEV0 Minicamp Changsha 2026 Hackathon (*ProteinSplitAudit*)
 - **2026** — **Semi-finalist**, AI Skillathon 2026 (智极松 2026 晋级半决赛 · 后期主动放弃)
+- **2026** — **Gallery Popularity Top 1**, AdventureX 2026 (*InspireFlow*)
 - **2026** — BuilderUP Hangzhou Station 2606 (*Supported by 4 teams*)
 - **2025** — **3rd Prize**, Hangzhou Primary & Secondary School Coding Activity & Code Challenge (杭州市中小学生科技节编程挑战赛)
 - **2025** — National Computer Rank Examination (NCRE) — Level 1
@@ -183,9 +206,9 @@ A lightweight, gesture-driven learning platform with a "Magnetic" UI concept.
 
 ## Technical Skills
 
-- **Core Languages**: Python, Rust, Go, C++, C#, Java, PHP, JavaScript, TypeScript, SQL, Bash
+- **Core Languages**: Python, Rust, Zig, Go, C++, C#, Java, PHP, JavaScript, TypeScript, SQL, Bash
 - **Frontend & UI/UX**: Next.js, React, Vue.js, HTML5, CSS3, Tailwind CSS, Soft UI, Figma, Pixso, js.design
-- **AI & Systems**: AI Agent Harness (Saya), LLM Integration, PyTorch, Data Leakage Auditing, Live2D Rigging / WebGL
+- **AI & Systems**: AI Agent Harness (Soyo Harness, formerly Saya), Apple Silicon Local Inference (Metal / SME2 / CoreML), LLM Integration, PyTorch, Data Leakage Auditing, Live2D Rigging / WebGL
 - **Backend & Cloud**: Flask, Django, Go-Iris, Linux, Docker, Baota Panel, Cloudflare CDN, GitHub Actions / CI/CD Workflows
 - **Cross-Platform & Game Dev**: Flutter, uni-app, Unity 2D, Phaser.js
 - **Hardware & IoT**: PCB Layout, Circuit Design, Schematic Capture & Soldering, PlatformIO
