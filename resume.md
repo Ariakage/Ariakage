@@ -52,7 +52,7 @@ A 16-year-old full-stack software engineer and interaction designer with an arde
 
 - **Nov 2026 – Present**  
   **SoyingTech (Soying Technology Limited)**  
-  *Full-Stack Developer*  
+  *CEO*  
 
 - **Feb 2026 – Present** (Initial active phase: Feb 2026 – Aug 2026)  
   **SRInternet Studio (SR思锐工作室)**  

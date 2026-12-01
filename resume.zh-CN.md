@@ -58,7 +58,7 @@
 
 - **2026 年 11 月至今**
   **SoyingTech（Soying Technology Limited）**
-  *全栈开发工程师*
+  *CEO*
 
 - **2026 年 2 月至今**（首个活跃阶段：2026 年 2 月 – 2026 年 8 月）
   **SR 思锐工作室（SRInternet Studio）**
