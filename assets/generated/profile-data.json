@@ -1,26 +1,26 @@
 {
   "username": "Ariakage",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "public_repos": 41,
-  "stars": 84,
+  "stars": 85,
   "collaboration": {
-    "commits": 1854,
+    "commits": 1896,
     "prs": 47,
-    "prs_merged": 42,
-    "prs_open": 4,
+    "prs_merged": 43,
+    "prs_open": 3,
     "issues": 22,
-    "stars": 85,
+    "stars": 86,
     "reviews": 0,
-    "followers": 11,
+    "followers": 12,
     "contributed_repos": 18
   },
   "languages": {
-    "Zig": 14203405,
-    "Rust": 11953243,
-    "Python": 6117470,
+    "Zig": 14257671,
+    "Rust": 12065482,
+    "Python": 6271969,
     "HTML": 2755701,
     "Metal": 1745098,
-    "TypeScript": 1232742,
+    "TypeScript": 1245648,
     "Swift": 1029576,
     "CSS": 920007,
     "Jupyter Notebook": 684246,
@@ -47,10 +47,6 @@
     "Perl": 552
   },
   "days": [
-    {
-      "date": "2025-12-02",
-      "count": 2
-    },
     {
       "date": "2025-12-03",
       "count": 4
@@ -1497,7 +1493,7 @@
     },
     {
       "date": "2026-11-29",
-      "count": 19
+      "count": 21
     },
     {
       "date": "2026-11-30",
@@ -1505,7 +1501,11 @@
     },
     {
       "date": "2026-12-01",
-      "count": 21
+      "count": 37
+    },
+    {
+      "date": "2026-12-02",
+      "count": 24
     }
   ]
 }
