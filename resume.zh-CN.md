@@ -15,7 +15,7 @@
   - **𝕏（Twitter）**：[x.com/Ariakage_](https://x.com/Ariakage_)
   - **个人网站**：[ariakage.com](https://ariakage.com)
   - **Figma**：[figma.com/@Ariakage](https://www.figma.com/@Ariakage)
-  - **LinkedIn**：[linkedin.com/in/佳杰-陈-660b2038b](https://www.linkedin.com/in/佳杰-陈-660b2038b)
+  - **LinkedIn**：[linkedin.com/in/jiajie-chen-660b2038b](https://www.linkedin.com/in/jiajie-chen-660b2038b)
   - **小红书**：[咏影 Ariakage](https://xhslink.com/m/8b6zlBXYK84)
   - **抖音**：[咏影 Ariakage](https://www.douyin.com/user/MS4wLjABAAAALxZw1hKIPW7_o4HuzBvtc5vkJfpABLlncQW7Ms1g39fXBT_eXXGRj-txaPMl4G6M)
   - **微信公众号**：咏影冥界

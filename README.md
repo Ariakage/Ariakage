@@ -11,7 +11,8 @@
   <a href="./resume.md">Resume</a> &nbsp; / &nbsp;
   <a href="mailto:ariakage@outlook.com">Email</a> &nbsp; / &nbsp;
   <a href="https://space.bilibili.com/397468524">Bilibili</a> &nbsp; / &nbsp;
-  <a href="https://x.com/Ariakage_">𝕏 @Ariakage_</a>
+  <a href="https://x.com/Ariakage_">𝕏 @Ariakage_</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/jiajie-chen-660b2038b">LinkedIn</a>
 </p>
 
 ## Hiya, I'm Ariakage. <img src="./trans.svg" width="62" height="20" alt="Trans pride" />

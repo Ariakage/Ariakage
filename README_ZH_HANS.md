@@ -11,7 +11,8 @@
   <a href="./resume.md">我的简历</a> &nbsp; / &nbsp;
   <a href="mailto:ariakage@outlook.com">给我写信</a> &nbsp; / &nbsp;
   <a href="https://space.bilibili.com/397468524">哔哩哔哩</a> &nbsp; / &nbsp;
-  <a href="https://x.com/Ariakage_">𝕏 @Ariakage_</a>
+  <a href="https://x.com/Ariakage_">𝕏 @Ariakage_</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/jiajie-chen-660b2038b">LinkedIn</a>
 </p>
 
 ## 你好呀，我是 Ariakage 咏影。<img src="./trans.svg" width="62" height="20" alt="跨性别骄傲旗帜" />

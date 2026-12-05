@@ -14,6 +14,7 @@
   - **GitHub**: [github.com/Ariakage](https://github.com/Ariakage)
   - **𝕏 (Twitter)**: [x.com/Ariakage_](https://x.com/Ariakage_)
   - **Website**: [ariakage.com](https://ariakage.com)
+  - **LinkedIn**: [linkedin.com/in/jiajie-chen-660b2038b](https://www.linkedin.com/in/jiajie-chen-660b2038b)
   - **Bonjour!**: [bonjour.bio/ariakage](https://bonjour.bio/ariakage)
 
 ---
