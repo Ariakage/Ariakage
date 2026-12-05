@@ -14,7 +14,7 @@
   <a href="https://x.com/Ariakage_">𝕏 @Ariakage_</a>
 </p>
 
-## Hiya, I'm Ariakage. <img src="./trans.svg" width="62" height="20" alt="Trans pride" />
+## Hiya, I'm Ariakage. $`\text{🏳️‍⚧️}\hspace{0.35em}\textsf{\color{#5BCEFA}{T}\color{#F5A9B8}{r}\color{#FFFFFF}{a}\color{#F5A9B8}{n}\color{#5BCEFA}{s}}`$
 
 > **Pronunciation**: English *Aria* /ˈɑːriə/ + Japanese *kage* /kaɡe/.
 
