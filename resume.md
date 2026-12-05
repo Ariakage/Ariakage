@@ -65,6 +65,9 @@ A 16-year-old full-stack software engineer and interaction designer with an arde
   *Frontend Developer*  
   - Modern web frontend development and collaborative application features.
 
+- **2026**  
+  **N1 Project Interview** (invited by [Kehan Dong](https://baike.baidu.com/item/%E8%91%A3%E7%A7%91%E5%90%AB/49998920), former YC China member)
+
 - **Jul 2026 – Nov 2026**  
   **Gravel Evolution (北京砾石进化信息技术有限责任公司) & MoonStone**  
   *Technical Contributor, DevOps / Visual Designer & Hackathon Co-Initiator*  
