@@ -108,10 +108,10 @@
 面向 Codex 和 AI Agent 的 Live2D 自动化创作工作流。
 - 自动完成从 PSD / PNG 图层拆分，到 Live2D 绑定、网格变形和参数绑定的整条流程。
 - 引入实时 WebGL 渲染校验，服务于 Agent 自主交互流程。
-- GitHub 获得 64 个 Star（截至 2026 年 12 月）。
+- GitHub 获得 66 个 Star（截至 2026 年 12 月）。
 - [GitHub：Ariakage/live2d-agent-kit](https://github.com/Ariakage/live2d-agent-kit)
 
-**简儿 Pro（JianerPro）**（2026 年 2 月 – 2026 年 8 月，担任核心负责人）
+**简儿 Pro（JianerPro）**（2026 年 2 月 – 2026 年 8 月，期间担任核心负责人）
 结合 Galgame 式养成机制、情感支持与隐形安全功能的 AI 陪伴应用。
 - 2026 年 8 月前担任核心项目负责人和首席架构师，此后因个人事务卸任核心领导职务。
 - 开发了高度拟真的 AI 女友角色，具备鲜明的性格变化（傲娇、悠闲、情绪反应丰富）。

@@ -103,10 +103,10 @@ A modular, event-driven AI Agent harness built in Rust for both coding and gener
 An automated Live2D creation workflow tailored for Codex and AI agents.  
 - Automates the pipeline from PSD/PNG layer decomposition to Live2D rigging, mesh deformation, and parameter binding.  
 - Incorporates real-time WebGL rendering validation for autonomous agent interaction pipelines.  
-- 64 stars on GitHub (as of Dec 2026).  
+- 66 stars on GitHub (as of Dec 2026).  
 - [GitHub: Ariakage/live2d-agent-kit](https://github.com/Ariakage/live2d-agent-kit)
 
-**JianerPro** *(Feb 2026 – Aug 2026 as Core Lead)*  
+**JianerPro** *(Feb 2026 – Aug 2026; served as Core Lead during this period)*  
 An AI companion application combining Galgame-style nurturing mechanics with emotional support and invisible safety features.  
 - Served as Core Project Lead and Lead Architect until August 2026 (stepped down from core leadership afterward due to personal affairs).  
 - Developed a highly realistic AI girlfriend character with distinct personality dynamics (tsundere, leisurely, emotionally reactive).  
