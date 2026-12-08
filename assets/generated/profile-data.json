@@ -1,34 +1,34 @@
 {
   "username": "Ariakage",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "public_repos": 41,
-  "stars": 89,
+  "stars": 90,
   "collaboration": {
-    "commits": 2029,
+    "commits": 2091,
     "prs": 47,
     "prs_merged": 44,
     "prs_open": 2,
     "issues": 22,
-    "stars": 91,
+    "stars": 92,
     "reviews": 0,
     "followers": 16,
     "contributed_repos": 18
   },
   "languages": {
-    "Zig": 15011833,
+    "Zig": 16188672,
     "Rust": 12065482,
-    "Python": 6574576,
+    "Python": 6877751,
     "HTML": 2755701,
     "TypeScript": 1881529,
-    "Metal": 1752354,
+    "Metal": 1846035,
     "Swift": 1029576,
     "CSS": 920007,
     "Jupyter Notebook": 684246,
     "JavaScript": 477045,
-    "Objective-C": 364010,
+    "Objective-C": 365914,
     "Go": 297482,
     "TeX": 200281,
-    "C": 113130,
+    "C": 114361,
     "Assembly": 112274,
     "Kotlin": 92810,
     "Vue": 81766,
@@ -40,17 +40,13 @@
     "Dart": 21232,
     "Objective-C++": 13380,
     "C#": 11604,
-    "Just": 8857,
+    "Just": 9310,
     "PowerShell": 3542,
     "Makefile": 2161,
     "Dockerfile": 1001,
     "Perl": 552
   },
   "days": [
-    {
-      "date": "2025-12-08",
-      "count": 0
-    },
     {
       "date": "2025-12-09",
       "count": 0
@@ -1501,11 +1497,15 @@
     },
     {
       "date": "2026-12-06",
-      "count": 42
+      "count": 52
     },
     {
       "date": "2026-12-07",
-      "count": 0
+      "count": 31
+    },
+    {
+      "date": "2026-12-08",
+      "count": 21
     }
   ]
 }
